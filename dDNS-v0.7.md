@@ -172,7 +172,7 @@ Windows 8,10,11, MacOS, Ubuntu.
 
 Milestone 1: prepare test network (RiV-mesh)
 
-Milestone 2: development and test
+Milestone 2: development and test (in progress)
 
 Development:
 
