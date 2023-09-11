@@ -170,9 +170,9 @@ Windows 8,10,11, MacOS, Ubuntu.
 
 # **Milestones**
 
-Milestone 1: prepare test network (RiV-mesh)
+**Milestone 1**: prepare test network (RiV-mesh)
 
-Milestone 2: development and test (in progress)
+**Milestone 2**: development and test (in progress)
 
 Development:
 
@@ -196,7 +196,7 @@ Architecture:
 
 2.  DN registration auction interface (RSA blockchain)
 
-Milestone 3:
+**Milestone 3**:
 
 Development:
 
@@ -216,7 +216,7 @@ Architecture:
 
 1.  Requirements draft document
 
-Milestone 4:
+**Milestone 4**:
 
 Development:
 
@@ -234,7 +234,7 @@ Architecture:
 
 2.  DN status interface (RSA blockchain)
 
-Milestone 5:
+**Milestone 5**:
 
 Development:
 
@@ -250,13 +250,13 @@ Architecture:
 
 2.  DN update interface (RSA blockchain)
 
-Milestone 6:
+**Milestone 6**:
 
 Development:
 
 1.  Bug fixes upon QA feedback (RiV-mesh)
 
-Milestone 7:
+**Milestone 7**:
 
 Development:
 
@@ -268,7 +268,7 @@ Development:
 
 QA: Regression tests
 
-Milestone 8:
+**Milestone 8**:
 
 Development:
 
@@ -278,7 +278,7 @@ QA:
 
 1.  Integration tests. DN update. Bug fixes.
 
-Milestone 9:
+**Milestone 9**:
 
 Development:
 
@@ -294,7 +294,7 @@ Architecture:
 
 1.  DN transfer interface (RSA blockchain)
 
-Milestone 9:
+**Milestone 9**:
 
 Development:
 
@@ -304,7 +304,7 @@ QA:
 
 2.  Regression tests. DN registration.
 
-Milestone 9:
+**Milestone 10**:
 
 Development:
 
@@ -312,11 +312,11 @@ Development:
 
 QA: Performance tests.
 
-Milestone 10:
+**Milestone 11**:
 
 1.  Desktop app presentation, DN registration, DN update, DN transfer
 
-Milestone 11:
+**Milestone 12**:
 
 1.  Security audit.
 
